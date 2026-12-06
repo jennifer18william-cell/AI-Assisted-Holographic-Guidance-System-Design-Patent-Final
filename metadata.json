@@ -1,0 +1,8 @@
+{
+  "name": "Remix AI-Assisted Holographic Guidance System Design Patent ",
+  "description": "Interactive 3D engineering prototype for robot-assisted surgery visualization and CAED presentation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
